@@ -1,0 +1,11 @@
+2026-07-04 09:00:12 INFO Login successful User: john IP: 192.168.1.20
+
+2026-07-04 09:01:45 WARNING Login failed User: admin IP: 192.168.1.25
+
+2026-07-04 09:02:18 WARNING Login failed User: admin IP: 192.168.1.25
+
+2026-07-04 09:03:10 INFO Login successful User: alice IP: 192.168.1.30
+
+2026-07-04 09:04:22 WARNING Login failed User: root IP: 192.168.1.40
+
+2026-07-04 09:05:01 WARNING Login failed User: admin IP: 192.168.1.25

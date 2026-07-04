@@ -1,0 +1,8 @@
+===== Security Report =====
+
+Failed Login Summary
+192.168.1.25 -> 3 failed login(s)
+192.168.1.40 -> 1 failed login(s)
+
+Possible Brute Force Attacks
+192.168.1.25
